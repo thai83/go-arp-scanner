@@ -4,7 +4,7 @@ A low-level Linux networking utility written in Go that builds Layer 2 Ethernet 
 
 It uses the Go standard library (`net/netip`, `encoding/binary`) plus `golang.org/x/sys/unix`, with no high-level packet-capture wrappers. The project demonstrates wire-level protocol handling and OS network stack integration in idiomatic Go.
 
-**Related implementations:** the same tool in C and C++17 lives in [linux-raw-socket-arp](https://github.com/thai83/linux-raw-socket-arp).
+**Related implementations:** the same tool in C and C++17 lives in [linux-raw-socket-arp](https://github.com/thai83/networking).
 
 ## How It Works
 
